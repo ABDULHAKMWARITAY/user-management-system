@@ -78,7 +78,11 @@ A comprehensive PHP and MySQL based user management system that allows administr
    - Click the "Delete" button next to the user you want to remove
    - Confirm the deletion when prompted
 
-## Database Schema
+## Database Documentation
+
+For detailed database documentation including the Entity-Relationship Diagram (ERD), table schema, and sample queries, please see the [Database Documentation](DATABASE.md).
+
+### Database Schema
 
 The system uses a single table to store user information:
 
@@ -131,23 +135,29 @@ The system uses a single table to store user information:
 
 ## Screenshots
 
-1. **User Management Dashboard**
-   - Overview of all users grouped by roles
-   - Quick access to user management functions
-   
-   ![User Management Dashboard](https://example.com/path/to/screenshot1.png)
+### 1. User Management Dashboard
+![User Management Dashboard](Capture.PNG)
+*Overview of all users grouped by roles*
+*Quick access to user management functions*
 
-2. **Role-Based Filtering**
-   - Filter users by specific roles
-   - Visual indicators for different user types
-   
-   ![Role-Based Filtering](https://example.com/path/to/screenshot2.png)
+### 2. Role-Based Views
+#### Admin View
+![Admin View](adminscr.PNG)
 
-3. **Add/Edit User Interface**
-   - Intuitive form for adding or editing users
-   - Input validation and role selection
-   
-   ![Add/Edit User](https://example.com/path/to/screenshot3.png)
+#### Player View
+![Player View](playerscr.PNG)
+
+#### Agent View
+![Agent View](agentscr.PNG)
+
+#### Club Manager View
+![Club Manager View](managerscr.PNG)
+
+### 3. User Management
+#### Add/Edit User Interface
+![Edit User](edit-user-scr.PNG)
+*Intuitive form for adding or editing users*
+*Input validation and role selection*
 
 ## API Endpoints (if applicable)
 

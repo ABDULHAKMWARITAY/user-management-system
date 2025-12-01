@@ -62,6 +62,14 @@ $users = $user->getAllUsers();
 </head>
 <body>
     <div class="container">
+        <header class="text-center my-5">
+            <h1 class="display-4 fw-bold text-primary">
+                <i class="bi bi-people-fill me-2"></i>User Management System
+            </h1>
+            <p class="lead text-muted">Manage users, roles, and permissions with ease</p>
+            <hr class="my-4">
+        </header>
+
         <?php if (!empty($message)): ?>
             <div class="alert alert-dismissible fade show" role="alert">
                 <?php echo $message; ?>
